@@ -7,7 +7,7 @@ contrast=1
 invert= False
 chars=""
 
-def ascii_gui(image,height,width,charset,contrast,invert,chars):          
+def main(image,height,width,charset,contrast,invert,chars):          
     while True:
         
         print(f"""
@@ -103,7 +103,7 @@ def ascii_gui(image,height,width,charset,contrast,invert,chars):
         elif choice==7:
             break
             
-ascii_gui(image,height,width,charset,contrast,invert,chars)
+main(image,height,width,charset,contrast,invert,chars)
 
 
 
