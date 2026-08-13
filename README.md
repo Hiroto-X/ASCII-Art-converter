@@ -222,7 +222,9 @@ If you enter only the filename, make sure the image is located in the same direc
 
 
 
-!\[ASCII Art Before and After](ascii\_dog\_before\_after.png)
+### Example Output
+
+![ASCII Art Before and After](ascii_dog_before_after.png)
 
 
 
@@ -300,9 +302,7 @@ ASCII-Art-converter/
 
 │
 
-├── hiro.txt
-
-└── hirotoo.txt
+└── long_nose_dog.txt
 
 ```
 
