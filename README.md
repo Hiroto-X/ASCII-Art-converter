@@ -228,6 +228,10 @@ If you enter only the filename, make sure the image is located in the same direc
 
 
 
+This example output is generated with 150x150 resolution viewing in ascii art viewing website.
+
+
+
 \## Requirements
 
 
