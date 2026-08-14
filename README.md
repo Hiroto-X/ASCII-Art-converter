@@ -1,4 +1,4 @@
-\# ASCII Art Converter
+# ASCII Art Converter
 
 
 
@@ -10,29 +10,29 @@ I made this project while learning Python because I wanted to build something pr
 
 
 
-\## Features
+## Features
 
 
 
-\* Choose an image and convert it to grayscale
+* Choose an image and convert it to grayscale
 
-\* Change the ASCII resolution
+* Change the ASCII resolution
 
-\* Choose between different character sets
+* Choose between different character sets
 
-\* Create your own custom character set
+* Create your own custom character set
 
-\* Adjust image contrast
+* Adjust image contrast
 
-\* Invert the image
+* Invert the image
 
-\* Preview the ASCII art directly in the terminal
+* Preview the ASCII art directly in the terminal
 
-\* Save the generated ASCII art as a `.txt` file
+* Save the generated ASCII art as a `.txt` file
 
 
 
-\### Character Sets
+### Character Sets
 
 
 
@@ -52,11 +52,11 @@ You can also enter your own characters and create a custom character set.
 
 
 
-\## Installation
+## Installation
 
 
 
-\### 1. Clone the repository
+### 1. Clone the repository
 
 
 
@@ -68,7 +68,7 @@ git clone https://github.com/Hiroto-X/ASCII-Art-converter.git
 
 
 
-\### 2. Go into the project folder
+### 2. Go into the project folder
 
 
 
@@ -80,11 +80,11 @@ cd ASCII-Art-converter
 
 
 
-\### 3. Install the required library
+### 3. Install the required library
 
 
 
-This project uses \*\*Pillow\*\* for image processing.
+This project uses **Pillow** for image processing.
 
 
 
@@ -96,7 +96,7 @@ pip install Pillow
 
 
 
-\### 4. Run the program
+### 4. Run the program
 
 
 
@@ -112,7 +112,7 @@ That's it. The program will open in the terminal and show you a menu with the av
 
 
 
-\## How It Works
+## How It Works
 
 
 
@@ -146,15 +146,15 @@ Using the original image resolution would produce a very large ASCII output that
 
 
 
-For the Python terminal, I usually recommend a resolution around \*\*50–70\*\*, depending on the image and terminal size.
+For the Python terminal, I usually recommend a resolution around **50–70**, depending on the image and terminal size.
 
 
 
-If you want to view larger ASCII art more comfortably, you can use an ASCII art viewer and increase the resolution to around \*\*200\*\*.
+If you want to view larger ASCII art more comfortably, you can use an ASCII art viewer and increase the resolution to around **200**.
 
 
 
-\### Important: Select a Character Set
+### Important: Select a Character Set
 
 
 
@@ -170,7 +170,7 @@ Otherwise, the program will raise an error when you try to generate the image.
 
 
 
-\## Example
+## Example
 
 
 
@@ -178,7 +178,7 @@ The repository contains a few example images and generated `.txt` files that you
 
 
 
-\### Changing Contrast
+### Changing Contrast
 
 
 
@@ -188,13 +188,13 @@ You can increase or decrease the contrast of the image before generating the ASC
 
 ```text
 
-\[3] Change Contrast
+[3] Change Contrast
 
 ```
 
 
 
-\### Using Your Own Image
+### Using Your Own Image
 
 
 
@@ -204,7 +204,7 @@ You can use your own image by selecting:
 
 ```text
 
-\[0] Choose Image
+[0] Choose Image
 
 ```
 
@@ -218,7 +218,7 @@ If you enter only the filename, make sure the image is located in the same direc
 
 
 
-\### Example Output
+### Example Output
 
 
 
@@ -232,27 +232,27 @@ This example output is generated with 150x150 resolution viewing in ascii art vi
 
 
 
-\## Requirements
+## Requirements
 
 
 
-\* Python 3.x
+* Python 3.x
 
-\* Pillow
-
-
-
-\## Built With
+* Pillow
 
 
 
-\* Python
-
-\* Pillow
+## Built With
 
 
 
-\## Why I Made This
+* Python
+
+* Pillow
+
+
+
+## Why I Made This
 
 
 
@@ -264,17 +264,17 @@ It helped me practice things like:
 
 
 
-\* Loops
+* Loops
 
-\* Functions
+* Functions
 
-\* User input
+* User input
 
-\* File handling
+* File handling
 
-\* Working with images
+* Working with images
 
-\* Using an external Python library
+* Using an external Python library
 
 
 
@@ -282,7 +282,7 @@ It's still a work in progress, and I'll probably add more features as I learn.
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -316,11 +316,11 @@ The image and `.txt` files are included as example inputs and generated outputs.
 
 
 
-\## Author
+## Author
 
 
 
-\*\*Hiroto-X\*\*
+**Hiroto-X**
 
 
 
